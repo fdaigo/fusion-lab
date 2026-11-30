@@ -22,6 +22,8 @@ jobs:
       - name: Prepare link-shared preview
         run: python3 stage_pages.py "${RUNNER_TEMP}/fusion-pages"
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ runner.temp }}/fusion-pages
