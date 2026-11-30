@@ -12,6 +12,10 @@ export const sources = {
   nif: ['LLNL｜The Age of Ignition', 'https://lasers.llnl.gov/sites/lasers/files/2023-06/Age_of_Ignition.pdf'],
   jet: ['UKAEA｜JET最終D–T実験', 'https://www.ukaea.org/news/fusion-research-facility-jets-final-tritium-experiments-yield-new-energy-record/'],
   w7x: ['IPP｜Wendelstein 7-X性能報告', 'https://www.ipp.mpg.de/5532945/w7x?c=14226'],
+  nrc: ['U.S. NRC｜Fusion FAQs', 'https://www.nrc.gov/materials/fusion/faq'],
+  nrccompare: ['U.S. NRC｜核分裂と核融合の違い', 'https://www.nrc.gov/materials/fusion/fission-vs-fusion'],
+  jpo: ['特許庁｜特許出願技術動向調査報告書「核融合発電」', 'https://www.jpo.go.jp/resources/report/gidou-houkoku/tokkyo/document/index/2025_01.pdf'],
+  mext: ['文部科学省｜フュージョンエネルギーに関する政策の検討状況', 'https://www.mext.go.jp/content/20261109-mxt-kaisen-000052872_09.pdf'],
 };
 export const chapters = [
  {id:'energy', title:'なぜエネルギーが必要なの？', lead:'家の明かりから、電気が届くまでの道をたどる。', levels:[

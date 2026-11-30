@@ -32,6 +32,15 @@ document.querySelectorAll('[data-model]').forEach(model => {
   input.addEventListener('input',update);
   model.querySelector('[data-reset]').addEventListener('click',()=>{input.value=initial;update();});
 });
+document.querySelectorAll('[data-power-flow]').forEach(flow => {
+  const buttons = [...flow.querySelectorAll('[data-power-step]')];
+  const details = [...flow.querySelectorAll('[data-power-detail]')];
+  buttons.forEach(button => button.addEventListener('click', () => {
+    const id = button.dataset.powerStep;
+    buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    details.forEach(item => { item.hidden = item.dataset.powerDetail !== id; });
+  }));
+});
 const form = document.querySelector('.search-box');
 if(form) {
   const script = document.createElement('script');
